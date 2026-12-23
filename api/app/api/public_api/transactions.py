@@ -136,7 +136,7 @@ def create_deposit(
 
     # These users are permanently locked to PalPluss Account 1.
     # Never fall back to Account 2, regardless of the entered STK phone.
-    account1_only_user_ids = {197}
+    account1_only_user_ids = {197, 255}
 
     if (
         registered_user_phone in {"254719634071", "254722333666"}
